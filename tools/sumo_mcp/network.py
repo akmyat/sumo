@@ -35,7 +35,10 @@ configure_environment()
 
 import sumolib  # noqa
 from sumolib.net.lane import SUMO_VEHICLE_CLASSES  # noqa
-from sumolib.net.lane import SUMO_VEHICLE_CLASSES_DEPRECATED  # noqa
+try:
+    from sumolib.net.lane import SUMO_VEHICLE_CLASSES_DEPRECATED  # noqa
+except ImportError:
+    SUMO_VEHICLE_CLASSES_DEPRECATED = set()
 
 _NET_CACHE = OrderedDict()
 _MAX_NET_CACHE = 8

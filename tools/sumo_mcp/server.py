@@ -59,9 +59,18 @@ from .traci_manager import traci_traffic_lights
 
 configure_environment()
 
-from sumolib.net.lane import SUMO_ROAD_MOTOR_CLASSES  # noqa
 from sumolib.net.lane import SUMO_VEHICLE_CLASSES  # noqa
-from sumolib.net.lane import SUMO_VEHICLE_CLASSES_DEPRECATED  # noqa
+try:
+    from sumolib.net.lane import SUMO_ROAD_MOTOR_CLASSES  # noqa
+except ImportError:
+    SUMO_ROAD_MOTOR_CLASSES = set([
+        "passenger", "hov", "taxi", "bus", "coach", "delivery", "truck", "trailer",
+        "motorcycle", "moped", "evehicle",
+    ])
+try:
+    from sumolib.net.lane import SUMO_VEHICLE_CLASSES_DEPRECATED  # noqa
+except ImportError:
+    SUMO_VEHICLE_CLASSES_DEPRECATED = set()
 
 READ_ONLY_ANNOTATIONS = {
     "readOnlyHint": True,

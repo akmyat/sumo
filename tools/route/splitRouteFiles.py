@@ -252,7 +252,7 @@ class DepartChanger(handler.ContentHandler):
 
 
 def main(args=None):
-    ap = sumolib.options.ArgumentParser(usage="usage: %prog [options] <routefiles>")
+    ap = sumolib.options.ArgumentParser(usage="%(prog)s [options] <routefiles>")
     ap.add_argument("-f", "--detector-file", dest="detfile", category="input", type=ap.file,
                     help="read detectors from FILE", metavar="FILE")
     ap.add_argument("-v", "--verbose", action="store_true", dest="verbose",
