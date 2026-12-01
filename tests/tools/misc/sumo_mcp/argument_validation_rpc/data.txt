@@ -1,0 +1,8 @@
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"run_simulation","arguments":{"net_file":"net.net.xml","tripinfo_outptu":"x.xml"}}}
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"run_simulation","arguments":{"net_file":"net.net.xml","mesosim":"false"}}}
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"run_simulation","arguments":{"route_files":["a",3]}}}
+{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"generate_network","arguments":{"output_file":"x","network_type":"hex"}}}
+{"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"inspect_network","arguments":{}}}
+{"jsonrpc":"2.0","id":6,"method":"tools/call","params":{"name":"get_binary_options","arguments":{"binary_name":"/bin/sh"}}}
+{"jsonrpc":"2.0","id":7,"method":"tools/call","params":{"name":"run_application","arguments":{"application":"bash"}}}
+{"jsonrpc":"2.0","id":8,"method":"tools/call","params":{"name":"sumo_env_info","arguments":[]}}

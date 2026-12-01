@@ -1,0 +1,2 @@
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"analyze_tripinfo","arguments":{"tripinfo_file":"tripinfos.xml"}}}
+{"jsonrpc":"2.0","id":2,"method":"resources/read","params":{"uri":"sumo://reference/vclasses"}}

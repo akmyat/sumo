@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tripinfos>
+    <tripinfo id="veh0" depart="0.00" departDelay="0.00" arrival="20.00" duration="20.00" routeLength="250.00" waitingTime="2.00" timeLoss="4.50" vType="car" vaporized=""/>
+    <tripinfo id="veh1" depart="2.00" departDelay="1.00" arrival="32.00" duration="30.00" routeLength="300.00" waitingTime="6.00" timeLoss="9.50" vType="car"/>
+    <tripinfo id="bus0" depart="5.00" departDelay="0.00" arrival="45.00" duration="40.00" routeLength="300.00" waitingTime="10.00" timeLoss="14.00" vType="bus"/>
+    <tripinfo id="veh2" depart="9.00" departDelay="0.00" arrival="-1.00" duration="900.00" routeLength="10.00" waitingTime="800.00" timeLoss="850.00" vType="car" vaporized="end"/>
+    <tripinfo id="veh3" depart="9.00" departDelay="0.00" arrival="15.00" duration="6.00" routeLength="10.00" waitingTime="0.00" timeLoss="1.00" vType="car" vaporized="teleport"/>
+    <personinfo id="ped0" depart="0.00" type="DEFAULT_PEDTYPE" duration="50.00" waitingTime="1.00" timeLoss="2.00" traveltime="50.00">
+        <walk depart="0.00" arrival="50.00" duration="50.00" routeLength="60.00"/>
+    </personinfo>
+    <personinfo id="ped1" depart="0.00" type="DEFAULT_PEDTYPE" duration="-1" waitingTime="0.00" timeLoss="0.00" traveltime="-1">
+        <walk depart="0.00" arrival="-1" duration="-1" routeLength="10.00"/>
+    </personinfo>
+</tripinfos>

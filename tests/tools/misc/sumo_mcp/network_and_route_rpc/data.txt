@@ -1,0 +1,5 @@
+{"jsonrpc":"2.0","id":1,"method":"ping"}
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"inspect_network","arguments":{"net_file":"net.net.xml"}}}
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"find_optimal_route","arguments":{"net_file":"net.net.xml","from_edge":"0/0to1/0","to_edge":"2/0to3/0","mode":"fastest"}}}
+{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"check_network_connectivity","arguments":{"net_file":"net.net.xml","source_edge":"0/0to1/0"}}}
+{"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"create_route_file","arguments":{"output_file":"generated.rou.xml","vehicles":[{"id":"v1","depart":5,"edges":["0/0to1/0","1/0to2/0"]},{"id":"v0","depart":0,"edges":["0/0to1/0","1/0to2/0"]}]}}}
