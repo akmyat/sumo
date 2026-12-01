@@ -1,0 +1,117 @@
+{
+  "tool_count": 28,
+  "tools": [
+    {
+      "name": "sumo_env_info",
+      "description": "Inspect the local Eclipse SUMO environment, version, SUMO_HOME, available compiled CLI binaries (sumo, netconvert, netgenerate, duarouter, etc.), and Python libraries (sumolib, traci, libsumo, pyproj, lxml)."
+    },
+    {
+      "name": "get_binary_options",
+      "description": "Search official command-line flags, types, defaults, and descriptions for any SUMO executable (sumo, netconvert, netgenerate, duarouter, marouter, jtrrouter, od2trips, polyconvert, ...) via `--save-template -`."
+    },
+    {
+      "name": "generate_network",
+      "description": "Generate a synthetic SUMO road network (.net.xml) of type 'grid', 'spider', or 'random' using netgenerate, and return its structural summary."
+    },
+    {
+      "name": "convert_network",
+      "description": "Convert OpenStreetMap (.osm.xml), OpenDRIVE (.xodr), existing SUMO .net.xml, or plain XML node/edge/connection files into a compiled SUMO .net.xml via netconvert."
+    },
+    {
+      "name": "inspect_network",
+      "description": "Read a SUMO .net.xml file with sumolib and return edge/lane counts, road length (km), speed statistics, junction types, traffic light IDs, bounding boxes, and geo-projection info."
+    },
+    {
+      "name": "query_edges",
+      "description": "Search and inspect edges in a SUMO .net.xml by ID list, allowed vClass, street/ID substring, minimum lanes/speed, fringe status, or spatial proximity to (x, y) / (lon, lat)."
+    },
+    {
+      "name": "query_junctions",
+      "description": "Inspect junctions (nodes) and traffic light signal programs/phases in a SUMO .net.xml."
+    },
+    {
+      "name": "find_optimal_route",
+      "description": "Compute the fastest or shortest path between two edges in a SUMO .net.xml using sumolib's in-memory Dijkstra router, returning edge sequence, length, and travel time."
+    },
+    {
+      "name": "convert_coordinates",
+      "description": "Convert between geographic (lon, lat) and SUMO local (x, y) coordinates and snap to the closest road lane/edge."
+    },
+    {
+      "name": "check_network_connectivity",
+      "description": "Check weak graph connectivity components of a SUMO .net.xml and optionally compute downstream reachability from a specific source edge."
+    },
+    {
+      "name": "generate_random_trips",
+      "description": "Generate random vehicle or pedestrian trips (.trips.xml) and optionally compute routed vehicles (.rou.xml) on a SUMO network via randomTrips.py and duarouter."
+    },
+    {
+      "name": "create_route_file",
+      "description": "Write a schema-compliant SUMO .rou.xml file from structured vTypes, routes, vehicles, trips, flows, and persons (automatically sorted chronologically by depart/begin time)."
+    },
+    {
+      "name": "run_duarouter",
+      "description": "Convert SUMO trips or flows into complete edge-by-edge routes (.rou.xml) using duarouter (supports dijkstra, astar, CH, CHWrapper)."
+    },
+    {
+      "name": "create_sumo_config",
+      "description": "Create a valid SUMO configuration file (.sumocfg) linking network, routes, additionals, simulation horizon, and output files."
+    },
+    {
+      "name": "run_simulation",
+      "description": "Run a headless SUMO batch simulation from a .sumocfg or (net_file + route_files) and return aggregate vehicle, trip duration, waiting time, time loss, teleport, and safety statistics."
+    },
+    {
+      "name": "analyze_tripinfo",
+      "description": "Parse a SUMO tripinfo XML (.xml or .xml.gz) and compute distributions (mean, std, min, p50, p95, max) for duration, route length, waiting time, time loss, depart delay, speed, vType breakdown, persons, containers, and emissions. Unfinished and vaporized trips are counted separately and only contribute to the emissions."
+    },
+    {
+      "name": "analyze_edgedata",
+      "description": "Parse a SUMO edgedata XML file and rank top congested/bottleneck road edges by waitingTime, timeLoss, density, occupancy, entered vehicles, or lowest_speed."
+    },
+    {
+      "name": "traci_start_session",
+      "description": "Start a live stateful SUMO (or sumo-gui) simulation controlled via TraCI under a named session_id."
+    },
+    {
+      "name": "traci_list_sessions",
+      "description": "List all active live TraCI simulation sessions and their current times and vehicle counts."
+    },
+    {
+      "name": "traci_close_session",
+      "description": "Close a live TraCI simulation session (or all sessions with close_all=true)."
+    },
+    {
+      "name": "traci_step",
+      "description": "Advance a live TraCI simulation by 'num_steps' or until 'target_time' (s), returning live vehicle, halting, speed, arrival, teleport, and collision KPIs."
+    },
+    {
+      "name": "traci_get_vehicles",
+      "description": "Query active vehicles in a live TraCI session, returning position, road/lane, speed, acceleration, waiting time, time loss, CO2 emissions, and leader gap."
+    },
+    {
+      "name": "traci_control_vehicle",
+      "description": "Dynamically add or control a vehicle in a live TraCI session: add, set_speed, slow_down, change_target, reroute_traveltime, change_lane, stop, resume, or remove."
+    },
+    {
+      "name": "traci_traffic_lights",
+      "description": "Inspect or control traffic light signals in a live TraCI session (inspect, set_phase, set_phase_duration, set_ryg_state, set_program)."
+    },
+    {
+      "name": "traci_network_metrics",
+      "description": "Query live edge or lane traffic metrics (vehicle_count, halting_vehicles, mean_speed_mps, occupancy_pct, waiting_time_s, travel_time_s, co2_mg_per_s) in an active TraCI session."
+    },
+    {
+      "name": "run_application",
+      "description": "Run any SUMO application (including jtrrouter, dfrouter, marouter, od2trips, polyconvert, activitygen, emissionsMap) with raw command line arguments. Use get_binary_options to find options."
+    },
+    {
+      "name": "run_tool",
+      "description": "Run a python tool from SUMO_HOME/tools (e.g. 'assign/duaIterate.py', 'routeSampler.py', 'import/gtfs/gtfs2pt.py', 'osmGet.py') or list the allowed tools if 'script' is omitted. Tools can only launch SUMO applications and other allowed tools."
+    },
+    {
+      "name": "traci_call",
+      "description": "Call any method of any TraCI domain in a live session, e.g. domain 'inductionloop', method 'getLastStepVehicleNumber', args ['det0']. Lists the methods of the domain if 'method' is omitted. The domain 'connection' provides load and simulationStep. Objects such as traffic light logics are passed in the form in which they are returned."
+    }
+  ]
+}

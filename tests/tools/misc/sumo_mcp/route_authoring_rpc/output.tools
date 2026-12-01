@@ -1,0 +1,3 @@
+{"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\n  \"output_file\": \"gen.rou.xml\",\n  \"element_counts\": {\n    \"vType\": 1,\n    \"route\": 2,\n    \"trip\": 0,\n    \"vehicle\": 2,\n    \"flow\": 0,\n    \"person\": 1\n  }\n}"}],"isError":false}}
+{"jsonrpc":"2.0","id":2,"result":{"content":[{"type":"text","text":"{\n  \"error\": \"Person 'p' requires a 'plan'.\",\n  \"error_type\": \"ValueError\"\n}"}],"isError":true}}
+{"jsonrpc":"2.0","id":3,"result":{"content":[{"type":"text","text":"{\n  \"error\": \"Attribute 'foo' of vehicle 'v' cannot be nested.\",\n  \"error_type\": \"ValueError\"\n}"}],"isError":true}}
